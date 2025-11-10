@@ -1,0 +1,141 @@
+.icon{
+    -webkit-mask: url('./images/ICON.svg') no-repeat;
+    mask: url('./images/ICON.svg') no-repeat;
+	width: 36px;
+	height: 33px;
+    display: inline-block;
+}
+.icon:hover {
+    background-color: var(--primary-color);
+}
+
+.icon-search {
+    background-color: var(--icon-color);
+    mask-position: -16px -79px;
+	width: 16px;
+	height: 16px;
+}
+.icon-infor {
+    background: url('./images/ICON.svg') no-repeat;
+    background-position: -54px -412px;
+	width: 52px;
+	height: 52px;
+    scale: 0.8;
+}
+.icon-menu {
+    background-color: var(--icon-color);
+    mask-position: -141px -658px;
+	width: 17px;
+	height: 17px;
+}
+.icon-notification{
+    background-color: var(--icon-color);
+    mask-position: -2px -634px;
+    width: 20px;
+    height: 21px;
+}
+.icon-website {
+    background-color: var(--icon-color);
+    mask-position: 0 -608px;
+	width: 21px;
+	height: 21px;
+}
+.icon-category{
+    background-color: var(--icon-color);
+    mask-position: -354px -354px;
+	width: 13px;
+	height: 13px;
+}
+.icon-filter{
+   background-color: var(--icon-color);
+   mask-position: -40px -656px;
+   width: 20px;
+   height: 20px;
+   min-width: 20px;
+   
+}
+.icon-help{
+    background-color: var(--icon-color);
+    mask-position: -74px -610px;
+	width: 20px;
+	height: 20px;
+}
+.icon-options{
+    background-color: var(--icon-color);
+    mask-position: -50px -610px;
+	width: 20px;
+	height: 20px;
+}
+.icon-setting{
+    background-color: var(--icon-color);
+    mask-position: -2px -138px;
+	width: 20px;
+	height: 20px;
+}
+.icon-profile{
+    background-color: var(--icon-color);
+    mask-position: -123px -139px;
+	width: 18px;
+	height: 18px;
+}
+.icon-export{
+    background-color: var(--icon-color);
+    mask-position: -62px -658px;
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+}
+.icon-interactive-history{
+    background-color: var(--icon-color);
+    mask-position: 0 -844px;
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+}
+.icon-notification-version{
+    background: url(https://amisplatform.misacdn.net/apps/recruit/icon-notification-version.d5e3dc604036ed5b.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.icon-user-control{
+    background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlYWRlcj0iMSIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.icon-cart{
+    background: url('https://cdnstore.misacdn.net/lib/static/cs-icon-store.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.icon-tick {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+    background-color: var(--icon-color);
+    mask-position: -208px -32px;
+    pointer-events: none;
+}
+.icon-tick .icon-tick-green{
+    background-color: #48bb56;
+}
+
+.icon-dropdown{
+    mask-position: -32px -48px;
+    width: 16px;
+    height: 16px;
+    background-color: #7a8188;
+    margin-left: -6px;
+    pointer-events: none;
+    cursor: pointer;
+}

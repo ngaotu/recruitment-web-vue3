@@ -1,0 +1,184 @@
+/* color palette from <https://github.com/vuejs/theme> */
+:root {
+  --vt-c-white: #ffffff;
+  --vt-c-white-soft: #f8f8f8;
+  --vt-c-white-mute: #f2f2f2;
+
+  --vt-c-black: #181818;
+  --vt-c-black-soft: #222222;
+  --vt-c-black-mute: #282828;
+
+  --vt-c-indigo: #2c3e50;
+
+  --vt-c-divider-light-1: rgba(60, 60, 60, 0.29);
+  --vt-c-divider-light-2: rgba(60, 60, 60, 0.12);
+  --vt-c-divider-dark-1: rgba(84, 84, 84, 0.65);
+  --vt-c-divider-dark-2: rgba(84, 84, 84, 0.48);
+
+  --vt-c-text-light-1: var(--vt-c-indigo);
+  --vt-c-text-light-2: rgba(60, 60, 60, 0.66);
+  --vt-c-text-dark-1: var(--vt-c-white);
+  --vt-c-text-dark-2: rgba(235, 235, 235, 0.64);
+  /* Background Colors */
+  --background-main-color: #EBECEF;
+  --background-header-color: #fff;
+  --background-white: #fff;
+  
+  /* Text Colors */
+  --text-color-primary: #111827;
+  --text-color-secondary: #fff;
+  --text-color-gray: #6B7280;
+  --text-color-gray-dark: #374151;
+  --text-color-white: #fff;
+  --text-size: 14px;
+  /* Primary Colors */
+  --primary-color: #2563eb;
+  --primary-color-dark: #1976D2;
+  --hover-button-primary: #2563eb;
+  
+  /* Border & Line Colors */
+  --border-color: #9CA3AF;
+  --border-color-light: #E5E5E5;
+  --border-color-gray: #E5E7EB;
+  /* icon color */
+  --icon-color: #7a8188;
+  /* Badge & Error */
+  --error-color: #db3700;
+  --badge-red: #F44336;
+  
+  /* Button Colors */
+  --button-gray: #F3F4F6;
+  --button-gray-hover: #E5E7EB;
+  
+  /* Overlay */
+  --overlay-color: rgba(0, 0, 0, 0.5);
+  
+  /* Font Families */
+  /* 
+   * CÁCH HOẠT ĐỘNG CỦA FONT STACK (Danh sách font dự phòng):
+   * 
+   * Trình duyệt sẽ thử từng font theo THỨ TỰ từ trái sang phải:
+   * 1. Thử 'Inter' (font chính từ Google Fonts)
+   *    - Nếu có → dùng Inter
+   *    - Nếu không có → chuyển sang font tiếp theo
+   * 
+   * 2. Thử -apple-system (font hệ thống macOS/iOS)
+   *    - Nếu đang dùng macOS/iOS → dùng font hệ thống
+   *    - Nếu không → chuyển sang font tiếp theo
+   * 
+   * 3. Thử BlinkMacSystemFont (font hệ thống macOS cũ)
+   *    - Tương tự như trên
+   * 
+   * 4. Thử 'Segoe UI' (font Windows)
+   *    - Nếu đang dùng Windows → dùng Segoe UI
+   * 
+   * 5. Thử Roboto (font Android)
+   *    - Nếu đang dùng Android → dùng Roboto
+   * 
+   * 6. Thử các font khác theo thứ tự...
+   * 
+   * 7. Cuối cùng: sans-serif (font generic)
+   *    - Luôn có sẵn trên mọi hệ thống
+   *    - Đây là "lưới an toàn" cuối cùng
+   * 
+   */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  
+  /* Font cho tiêu đề/heading */
+  --font-family-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Font cho nội dung (body text) */
+  --font-family-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  
+  /* Font cho code/monospace */
+  --font-family-mono: 'Courier New', Courier, 'Lucida Console', Monaco, monospace;
+  
+  /* Font cho button/controls */
+  --font-family-button: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* semantic color variables for this project */
+:root {
+  --color-background: var(--vt-c-white);
+  --color-background-soft: var(--vt-c-white-soft);
+  --color-background-mute: var(--vt-c-white-mute);
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-heading: var(--vt-c-text-light-1);
+  --color-text: var(--vt-c-text-light-1);
+
+  --section-gap: 160px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--vt-c-black);
+    --color-background-soft: var(--vt-c-black-soft);
+    --color-background-mute: var(--vt-c-black-mute);
+
+    --color-border: var(--vt-c-divider-dark-2);
+    --color-border-hover: var(--vt-c-divider-dark-1);
+
+    --color-heading: var(--vt-c-text-dark-1);
+    --color-text: var(--vt-c-text-dark-2);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  /* Sử dụng CSS variable cho font-family để dễ quản lý */
+  font-family: var(--font-family-base);
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Áp dụng font cho các loại phần tử khác nhau */
+
+/* Heading (h1-h6) - Sử dụng font-family cho heading */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+}
+
+h1 { font-size: 2em; font-weight: 700; }
+h2 { font-size: 1.75em; font-weight: 700; }
+h3 { font-size: 1.5em; font-weight: 600; }
+h4 { font-size: 1.25em; font-weight: 600; }
+h5 { font-size: 1.1em; font-weight: 600; }
+h6 { font-size: 1em; font-weight: 600; }
+
+/* Body text - Paragraphs, spans, divs */
+p, span, div, a, li {
+  font-family: var(--font-family-body);
+}
+
+/* Buttons và input controls */
+button, input, textarea, select {
+  font-family: var(--font-family-button);
+}
+
+/* Code và pre - Sử dụng monospace font */
+code, pre, kbd, samp {
+  font-family: var(--font-family-mono);
+  font-size: 0.9em;
+}
